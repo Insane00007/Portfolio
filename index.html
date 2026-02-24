@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syed Tousif - Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:#e2e8f0;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    padding:20px;
+    background:#020617;
+}
+
+nav a{
+    color:#38bdf8;
+    margin:0 20px;
+    text-decoration:none;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 8%;
+}
+
+.hero-text h1{
+    font-size:58px;
+    color:#f8fafc;
+}
+
+.hero-text p{
+    margin-top:15px;
+    color:#cbd5e1;
+}
+
+.btn{
+    margin-top:25px;
+    padding:12px 28px;
+    background:#38bdf8;
+    color:#020617;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.hero-img img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    border:6px solid #38bdf8;
+    object-fit:cover;
+}
+
+section{
+    padding:70px 8%;
+}
+
+h2{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#020617;
+    padding:25px;
+    border-radius:10px;
+    border:1px solid #1e293b;
+}
+
+.footer{
+    background:#020617;
+    text-align:center;
+    padding:30px;
+}
+/* Resume Popup */
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.75);
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+}
+
+.popup-content{
+    background:#020617;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    border:1px solid #38bdf8;
+}
+
+.popup-btn{
+    display:inline-block;
+    margin:10px;
+    padding:10px 20px;
+    background:#38bdf8;
+    color:#020617;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:600;
+}
+
+.close-btn{
+    margin-top:15px;
+    padding:8px 16px;
+    background:#ef4444;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+/* ================= MOBILE RESPONSIVE FIX ================= */
+@media (max-width: 900px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:15px;
+        padding:0;
+    }
+
+    /* HERO SECTION STACK */
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding:40px 20px;
+    }
+
+    .hero-text h1{
+        font-size:34px;
+    }
+
+    .hero-text p{
+        font-size:15px;
+    }
+
+    .hero-img{
+        margin-top:25px;
+    }
+
+    .hero-img img{
+        width:220px;
+        height:220px;
+    }
+
+    /* SECTIONS PADDING REDUCE */
+    section{
+        padding:50px 20px;
+    }
+
+    h2{
+        font-size:28px;
+    }
+
+    /* GRID → SINGLE COLUMN */
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    /* FOOTER */
+    .footer{
+        padding:25px 15px;
+        font-size:14px;
+    }
+
+    /* POPUP FIX */
+    .popup-content{
+        width:90%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#">Home</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+</nav>
+
+<section class="hero">
+<div class="hero-text">
+<h3>Hi, I am</h3>
+<h1>Syed Tousif</h1>
+<p>
+An aspiring software professional focused on building a strong career in
+Computer Applications. I aim to apply my technical abilities, analytical
+thinking, and creativity to develop efficient solutions and add value to
+an organization.<br>
+</p><br>
+<a href="#" class="btn" onclick="openResume()">Resume</a>
+</div>
+
+<div class="hero-img">
+<img src="exmaple.jpg">
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="container">
+<div class="card">
+<h3>Information Security</h3>
+<p>Basic understanding of system protection, vulnerability awareness, and safe networking practices.</p>
+</div>
+
+<div class="card">
+<h3>Cloud Technologies</h3>
+<p>Knowledge of modern cloud environments and how applications are deployed and managed online.</p>
+</div>
+
+<div class="card">
+<h3>Programming Knowledge</h3>
+<p>Experience in Java, Python, and C++ with an emphasis on object-oriented design.</p>
+</div>
+
+<div class="card">
+<h3>Professional Strengths</h3>
+<p>Strong problem-solving mindset, ability to collaborate, and willingness to learn new technologies.</p>
+</div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="container">
+<div class="card">
+<h3>Secondary School</h3>
+<p>Successfully completed foundational schooling with focus on core academic subjects.</p>
+</div>
+
+<div class="card">
+<h3>Pre-University</h3>
+<p>Studied higher secondary curriculum which strengthened analytical and logical skills.</p>
+</div>
+
+<div class="card">
+<h3>Bachelor of Computer Applications</h3>
+<p>Currently pursuing undergraduate studies in computing, gaining both theoretical and practical exposure.</p>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="container">
+<div class="card">
+<h3>Academic Development Work</h3>
+<p>Worked on multiple assignments involving programming logic and secure development practices.</p>
+</div>
+
+<div class="card">
+<h3>Security Testing Using Kali Linux</h3>
+<p>Explored penetration testing tools in a controlled lab setup to understand system vulnerabilities.</p>
+</div>
+
+<div class="card">
+<h3>Network Attack Simulation</h3>
+<p>Observed behavior of test payloads within a local environment to study defensive strategies.</p>
+</div>
+
+<div class="card">
+<h3>Automated Deployment Pipeline</h3>
+<p>Implemented a workflow connecting GitHub with AWS S3 to enable continuous deployment of web content.</p>
+</div>
+</div>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<div class="container">
+<div class="card">
+<h3>Cybersecurity Training</h3>
+<p>Learned essential concepts of digital safety, threat identification, and protection techniques.</p>
+</div>
+
+<div class="card">
+<h3>Cloud Fundamentals</h3>
+<p>Introduction to AWS and Azure services and how cloud platforms support scalable applications.</p>
+</div>
+
+<div class="card">
+<h3>Advanced MS Excel</h3>
+<p>Gained expertise in spreadsheets, data organization, and reporting tools.</p>
+</div>
+
+<div class="card">
+<h3>Foundation Program – Team Everest</h3>
+<p>Completed a professional development program focusing on communication and workplace readiness.</p>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<p><strong>Name:</strong> Syed Tousif</p>
+<p><strong>Phone:</strong> 9141606625</p>
+<p><strong>Email:</strong> syedtousif306@gmail.com</p>
+<p><strong>Location:</strong> Bangalore, India</p>
+<p>© 2026 Syed Tousif</p>
+</footer>
+<!-- Resume Popup -->
+<div id="resumePopup" class="popup">
+    <div class="popup-content">
+        <h3>Resume Options</h3>
+        <p>Select an action:</p>
+
+        <a href="tousif_resume.pdf" target="_blank" class="popup-btn">View</a>
+        <a href="tousif_resume.pdf" download class="popup-btn">Download</a>
+
+        <br>
+        <button onclick="closeResume()" class="close-btn">Cancel</button>
+    </div>
+</div>
+<script>
+function openResume(){
+    document.getElementById("resumePopup").style.display="flex";
+}
+
+function closeResume(){
+    document.getElementById("resumePopup").style.display="none";
+}
+</script>
+</body>
+</html>
